@@ -1,0 +1,81 @@
+{
+  "total_coins_detected": 6,
+  "total_value_egp": 3.5,
+  "calibration_source": "largest_circle_ref(25.0mm / 90.4px)",
+  "mm_per_px": 0.27655,
+  "color_check_enabled": true,
+  "counts_by_denomination": {
+    "0.25_EGP": 2,
+    "0.50_EGP": 2,
+    "1.00_EGP": 2,
+    "unknown": 0
+  },
+  "detections": [
+    {
+      "index": 1,
+      "x": 181,
+      "y": 310,
+      "radius_px": 45.2,
+      "estimated_diameter_mm": 25.0,
+      "denomination": "1.00_EGP",
+      "value_egp": 1.0,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    },
+    {
+      "index": 2,
+      "x": 235,
+      "y": 176,
+      "radius_px": 40.88,
+      "estimated_diameter_mm": 22.61,
+      "denomination": "0.50_EGP",
+      "value_egp": 0.5,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    },
+    {
+      "index": 3,
+      "x": 299,
+      "y": 334,
+      "radius_px": 36.92,
+      "estimated_diameter_mm": 20.42,
+      "denomination": "0.25_EGP",
+      "value_egp": 0.25,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    },
+    {
+      "index": 4,
+      "x": 83,
+      "y": 251,
+      "radius_px": 38.36,
+      "estimated_diameter_mm": 21.22,
+      "denomination": "0.25_EGP",
+      "value_egp": 0.25,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    },
+    {
+      "index": 5,
+      "x": 51,
+      "y": 437,
+      "radius_px": 40.52,
+      "estimated_diameter_mm": 22.41,
+      "denomination": "0.50_EGP",
+      "value_egp": 0.5,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    },
+    {
+      "index": 6,
+      "x": 356,
+      "y": 169,
+      "radius_px": 39.92,
+      "estimated_diameter_mm": 22.08,
+      "denomination": "1.00_EGP",
+      "value_egp": 1.0,
+      "gold_ratio": 0.0,
+      "color_hint": "silver/nickel"
+    }
+  ]
+}

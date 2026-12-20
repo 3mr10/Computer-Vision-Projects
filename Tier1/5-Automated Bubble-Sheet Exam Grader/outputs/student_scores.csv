@@ -1,0 +1,3 @@
+student_id,source_file,correct,total_questions,score_percent,blank_count,ambiguous_count,needs_manual_review,review_reasons,rectification_method
+img1,img1.png,14,20,70.0,0,0,False,,no_markers_scaled+auto_layout
+img2,img2.png,13,20,65.0,0,0,False,,no_markers_scaled+auto_layout
