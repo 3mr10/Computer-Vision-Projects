@@ -1,0 +1,4 @@
+source_file,rectification_method,ocr_status,char_accuracy_pct,cer
+luggage_tag_02.jpg,fallback_resize_no_quad,tesseract_ok,21.95,0.7805
+pilgrim_id_01.jpg,fallback_resize_no_quad,tesseract_ok,6.1,0.939
+pilgrim_id_03.jpg,homography_4_corners,tesseract_ok,89.02,0.1098

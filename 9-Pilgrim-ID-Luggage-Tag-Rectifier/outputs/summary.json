@@ -1,0 +1,23 @@
+[
+  {
+    "source_file": "luggage_tag_02.jpg",
+    "rectification_method": "fallback_resize_no_quad",
+    "ocr_status": "tesseract_ok",
+    "char_accuracy_pct": 21.95,
+    "cer": 0.7805
+  },
+  {
+    "source_file": "pilgrim_id_01.jpg",
+    "rectification_method": "fallback_resize_no_quad",
+    "ocr_status": "tesseract_ok",
+    "char_accuracy_pct": 6.1,
+    "cer": 0.939
+  },
+  {
+    "source_file": "pilgrim_id_03.jpg",
+    "rectification_method": "homography_4_corners",
+    "ocr_status": "tesseract_ok",
+    "char_accuracy_pct": 89.02,
+    "cer": 0.1098
+  }
+]
