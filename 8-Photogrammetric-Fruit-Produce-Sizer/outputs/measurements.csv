@@ -1,0 +1,14 @@
+source_file,item_index,length_mm,width_mm,equivalent_diameter_mm,area_mm2,aspect_ratio,ripeness_grade,mean_hue,mean_sat,mean_val,segmentation_method
+dates_batch.jpg,1,23.25,23.25,26.23,540.5,1.0,mixed_grade,109.0,222.1,200.0,grabcut
+dates_batch.jpg,2,27.35,13.91,19.38,295.0,1.97,ripe_red,8.6,177.4,74.0,grabcut
+dates_batch.jpg,3,30.92,14.92,21.32,356.9,2.07,ripe_red,9.9,184.8,65.3,grabcut
+dates_batch.jpg,4,28.5,14.5,20.26,322.3,1.97,ripe_red,8.3,172.1,82.9,grabcut
+dates_batch.jpg,5,25.93,13.45,18.52,269.3,1.93,ripe_red,9.3,182.1,69.6,grabcut
+mixed_ripeness.jpg,1,23.5,23.5,26.52,552.2,1.0,mixed_grade,109.0,221.8,199.7,grabcut
+mixed_ripeness.jpg,2,38.15,34.76,36.47,1044.3,1.1,unripe_green,55.2,163.3,156.4,grabcut
+mixed_ripeness.jpg,3,37.12,33.94,35.7,1001.1,1.09,turning_amber,32.4,186.3,201.3,grabcut
+mixed_ripeness.jpg,4,39.05,35.79,37.48,1103.1,1.09,ripe_red,16.3,185.0,186.4,grabcut
+tomatoes_ripe.jpg,1,23.25,23.25,26.23,540.6,1.0,mixed_grade,109.0,222.1,200.0,grabcut
+tomatoes_ripe.jpg,2,33.75,31.75,32.73,841.5,1.06,ripe_red,2.1,212.5,188.9,grabcut
+tomatoes_ripe.jpg,3,36.5,35.0,35.75,1003.7,1.04,ripe_red,2.0,217.0,180.1,grabcut
+tomatoes_ripe.jpg,4,30.5,29.0,29.75,694.9,1.05,ripe_red,2.2,207.6,193.2,grabcut
