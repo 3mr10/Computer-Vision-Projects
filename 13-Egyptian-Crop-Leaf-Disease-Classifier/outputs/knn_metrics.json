@@ -1,0 +1,116 @@
+{
+  "model": "knn_color_texture",
+  "accuracy": 0.9167,
+  "accuracy_pct": 91.67,
+  "num_val_samples": 240,
+  "confusion_matrix": [
+    [
+      40,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      40,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      37,
+      0,
+      1,
+      2
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      3
+    ],
+    [
+      1,
+      0,
+      9,
+      0,
+      26,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      40
+    ]
+  ],
+  "classification_report": {
+    "date_palm_healthy": {
+      "precision": 0.975609756097561,
+      "recall": 1.0,
+      "f1-score": 0.9876543209876543,
+      "support": 40.0
+    },
+    "date_palm_leaf_spot": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 40.0
+    },
+    "tomato_early_blight": {
+      "precision": 0.8043478260869565,
+      "recall": 0.925,
+      "f1-score": 0.8604651162790697,
+      "support": 40.0
+    },
+    "tomato_healthy": {
+      "precision": 1.0,
+      "recall": 0.925,
+      "f1-score": 0.961038961038961,
+      "support": 40.0
+    },
+    "tomato_late_blight": {
+      "precision": 0.9629629629629629,
+      "recall": 0.65,
+      "f1-score": 0.7761194029850746,
+      "support": 40.0
+    },
+    "tomato_leaf_mold": {
+      "precision": 0.8163265306122449,
+      "recall": 1.0,
+      "f1-score": 0.898876404494382,
+      "support": 40.0
+    },
+    "accuracy": 0.9166666666666666,
+    "macro avg": {
+      "precision": 0.9265411792932876,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9140257009641903,
+      "support": 240.0
+    },
+    "weighted avg": {
+      "precision": 0.9265411792932877,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9140257009641903,
+      "support": 240.0
+    }
+  },
+  "classes": [
+    "date_palm_healthy",
+    "date_palm_leaf_spot",
+    "tomato_early_blight",
+    "tomato_healthy",
+    "tomato_late_blight",
+    "tomato_leaf_mold"
+  ],
+  "train_samples": 960
+}

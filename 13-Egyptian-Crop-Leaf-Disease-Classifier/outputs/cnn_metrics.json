@@ -1,0 +1,16 @@
+{
+  "model": "transfer_mobilenet_v2",
+  "classes": [
+    "date_palm_healthy",
+    "date_palm_leaf_spot",
+    "tomato_early_blight",
+    "tomato_healthy",
+    "tomato_late_blight",
+    "tomato_leaf_mold"
+  ],
+  "accuracy": 0.9417,
+  "accuracy_pct": 94.17,
+  "epochs": 5,
+  "device": "cpu",
+  "weights_path": "outputs\\leaf_cnn_head.pt"
+}

@@ -1,0 +1,7 @@
+{
+  "knn_model": "knn_color_texture",
+  "knn_accuracy_pct": 91.67,
+  "cnn_model": "transfer_mobilenet_v2",
+  "cnn_accuracy_pct": 94.17,
+  "accuracy_delta_pp": 2.5
+}
